@@ -1,0 +1,54 @@
+{
+    "name": "UserInputControls",
+    "maps": [
+        {
+            "name": "Gameplay",
+            "id": "97b70640-46a7-47be-a5c5-16af2e5f21a1",
+            "actions": [
+                {
+                    "name": "FocusNextBoat",
+                    "type": "Button",
+                    "id": "1f09b7a0-ea75-49ec-9537-723669ba9646",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "FocusPrevBoat",
+                    "type": "Button",
+                    "id": "e0fe1b58-10b6-4673-a604-c42dba05d778",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "4ee2c038-8eca-4310-8bb2-33a976ef22ec",
+                    "path": "<Keyboard>/a",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "FocusNextBoat",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "ea396d14-9906-41aa-ad2e-1960275b48ec",
+                    "path": "<Keyboard>/d",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "FocusPrevBoat",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
